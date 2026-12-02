@@ -1,5 +1,7 @@
 # TubeAmp
 
+[English quick start](#english-quick-start)
+
 **윈앰프 감성의 Windows 음악 플레이어 · 유튜브 MP3 변환기**
 
 내 컴퓨터의 음악을 듣고, 10밴드 EQ로 소리를 조절하고, 앨범아트와 가사를 함께 보세요.
@@ -8,9 +10,24 @@
 
 ### [⬇ 최신 버전 다운로드](https://github.com/snowland213/TubeAmp-Releases/releases/latest)
 
-**Windows 10/11 64비트 · 한국어 UI · 현재 버전 3.1.3**
+**Windows 10/11 64비트 · 한국어 UI · 현재 버전 3.2.0**
 
-[설치·변경 사항](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.1.3) · [문제 제보 / 기능 제안](https://github.com/snowland213/TubeAmp-Releases/issues)
+[설치·변경 사항](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.0) · [문제 제보 / 기능 제안](https://github.com/snowland213/TubeAmp-Releases/issues)
+
+## English quick start
+
+TubeAmp is a free, Winamp-inspired music player for 64-bit Windows 10 and 11. Drop a folder of music onto the playlist, double-click a track, and adjust the sound with the 10-band equalizer. You can dock the playlist and lyrics beside the player or switch to a compact album-art view. The app interface is in Korean.
+
+1. Download and run `TubeAmp-Setup-3.2.0.exe`. The installer includes everything needed for playback and MP3 conversion. [Download the Windows installer](https://github.com/snowland213/TubeAmp-Releases/releases/download/v3.2.0/TubeAmp-Setup-3.2.0.exe)
+2. To find music on YouTube, click the red YouTube button and choose **유튜브 검색** (YouTube search). Double-click a song to add just that track to the conversion queue. Open a playlist to choose individual tracks or import all displayed tracks, up to the first 100 entries.
+3. New MP3 files use the song title. If a different file already has that name, TubeAmp adds a number such as `(2)`. Press **F1** for help or **F2** to check for updates. [3.2.0 release notes in English](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.0#english)
+
+## 3.2.0 유튜브 검색과 재생 경량화
+
+- 앱 안에서 노래와 재생목록을 검색합니다. 노래를 더블클릭하면 한 곡을 바로 가져오고, 재생목록에서는 같은 화면에서 받을 곡을 고릅니다.
+- 새 MP3는 곡 제목으로 저장합니다. 예전에 받은 파일 이름도 변환 대기열에서 정리할 수 있습니다.
+- 변환 기록에서 남은 작업을 이어받거나 실패한 곡만 다시 시도할 수 있습니다. Node.js와 FFmpeg가 포함됩니다.
+- 재생 엔진을 경량화하고 앨범 표지를 백그라운드에서 읽어 곡을 바꿀 때 화면이 더 빨리 반응합니다.
 
 ## 3.1.3 글꼴·가독성 개선
 
@@ -25,7 +42,7 @@
 - 다른 실행 창에서 파일을 전달할 때 과도하거나 잘못된 요청으로 자원이 계속 늘어나지 않도록 제한했습니다.
 - 빌드 구성요소를 갱신하고, 설치 안내의 Windows 보안 기능 해제 문구를 제거했습니다.
 
-기존 3.1.1 사용자는 앱에서 **F2 → 업데이트 확인**으로 설치할 수 있습니다.
+3.1.1 이상 정식판은 앱에서 **F2 → 업데이트 확인**으로 설치할 수 있습니다.
 
 ## 어떤 기능이 있나요?
 
@@ -36,13 +53,13 @@
 | 재생목록 | 파일·폴더 끌어놓기 · 순서 변경 · 검색 · 즐겨찾기 |
 | 가사 | LRC 동기 가사 표시 · 온라인 가사 검색 |
 | 화면 꾸미기 | 4가지 스킨 · UI 배율 조절 · 창 분리와 붙이기 · 앨범아트 미니 모드 |
-| 유튜브 → MP3 | 주소를 넣어 변환 · 128 / 192 / 320 kbps 선택 · 저장 폴더 지정 |
+| 유튜브 → MP3 | 곡·재생목록 검색 또는 주소 붙여넣기 · 곡 선택 · 128 / 192 / 320 kbps · 저장 폴더 지정 |
 | 온라인 업데이트 | 하루 한 번 새 버전 확인 · 앱에서 다운로드·검증·설치 |
 
 ## 처음 설치하기
 
 1. [최신 릴리스](https://github.com/snowland213/TubeAmp-Releases/releases/latest)를 엽니다.
-2. **Assets**에서 `TubeAmp-Setup-버전.exe`를 다운로드합니다. 현재 파일은 `TubeAmp-Setup-3.1.3.exe`입니다.
+2. **Assets**에서 `TubeAmp-Setup-3.2.0.exe`를 다운로드합니다.
 3. 설치 파일을 실행하고 안내에 따라 설치한 뒤 TubeAmp를 켭니다.
 4. 음악 파일이나 폴더를 재생목록에 끌어다 놓고, 원하는 곡을 더블클릭합니다. `Ctrl + O`로 파일을 추가해도 됩니다.
 
@@ -51,8 +68,9 @@
 
 ### 유튜브 MP3 변환을 쓰려면
 
-인터넷 연결과 [Node.js LTS](https://nodejs.org/)가 필요합니다. Node.js 설치 후 TubeAmp를 다시 실행하세요.
-`YT` 버튼으로 변환 창을 열고 **주소 붙여넣기 → 음질·저장 위치 선택 → MP3로 변환** 순서로 사용합니다.
+인터넷에 연결한 뒤 빨간 유튜브 버튼을 누르세요. 변환에 필요한 Node.js가 포함되어 있습니다.
+**유튜브 검색**에서 노래를 더블클릭하면 한 곡이 대기열에 들어갑니다. 재생목록에서는 전체 또는 선택한 곡을 가져옵니다. 긴 목록은 앞 100개 항목까지 표시합니다.
+영상이나 재생목록 주소를 직접 붙여 넣을 수도 있습니다. 저장 위치와 음질은 변환 화면에서 고르세요.
 온라인 가사 검색과 업데이트 확인에도 인터넷 연결이 필요합니다.
 
 ## 자주 쓰는 조작
@@ -85,7 +103,7 @@
 ## 궁금한 점 / 문제 해결
 
 **변환이 안 돼요.**  
-Node.js 설치 여부를 확인하고 TubeAmp를 다시 켜세요. 계속 실패하면 `F2`로 최신 버전을 확인한 뒤 `LOG`에서 오류를 확인해 주세요. 유튜브 변경이나 영상별 제한에 따라 변환이 실패할 수 있습니다.
+인터넷 연결과 영상이 유튜브에서 재생되는지 확인하세요. 계속 실패하면 `F2`로 최신 버전을 확인한 뒤 `LOG`에서 오류를 확인해 주세요. 유튜브 변경이나 영상별 제한에 따라 변환이 실패할 수 있습니다.
 
 **가사가 없거나 곡과 맞지 않아요.**  
 음악 파일과 같은 폴더에 같은 이름의 `.lrc` 파일을 넣거나, 가사 창의 온라인 검색을 사용하세요. 검색 결과와 동기 가사의 제공 여부는 곡마다 다릅니다.
