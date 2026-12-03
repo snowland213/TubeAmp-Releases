@@ -4,15 +4,19 @@
 
 **윈앰프 감성의 Windows 음악 플레이어 · 유튜브 MP3 변환기**
 
-내 컴퓨터의 음악을 듣고, 10밴드 EQ로 소리를 조절하고, 앨범아트와 가사를 함께 보세요.
-플레이어·재생목록·EQ 창을 원하는 자리에 놓거나, 앨범아트 중심의 미니 모드로 사용할 수 있습니다.
-개인이 제작해 무료로 배포하는 프로그램입니다.
+내 컴퓨터의 음악을 틀고, 가사를 따라 읽으며, 다음에 들을 곡을 유튜브에서 찾아보세요. 플레이어·재생목록·이퀄라이저(EQ)·가사 창을 원하는 자리에 붙여 쓸 수 있습니다. 작게 듣고 싶을 땐 앨범아트를 눌러 미니 모드로 바꾸세요. 개인이 제작해 무료로 배포합니다.
 
 ### [⬇ 최신 버전 다운로드](https://github.com/snowland213/TubeAmp-Releases/releases/latest)
 
 **Windows 10/11 64비트 · 한국어 UI · 현재 버전 3.2.2**
 
 [설치·변경 사항](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.2) · [문제 제보 / 기능 제안](https://github.com/snowland213/TubeAmp-Releases/issues)
+
+![클래식 스킨에서 ‘흰수염고래’를 재생하는 화면. 왼쪽에는 플레이어·EQ·재생목록이, 오른쪽에는 유튜브 검색과 동기 가사가 열려 있습니다.](./tubeamp-classic-desktop.png)
+
+**클래식 스킨 · 베타판 촬영** — 왼쪽에서 ‘흰수염고래’를 재생하는 동안 오른쪽에서는 ‘윤도현’을 검색하고, 현재 부르는 가사 줄이 초록색으로 강조됩니다.
+
+*Classic skin, captured in the beta. The player, EQ, and playlist are docked on the left. YouTube search and lyrics share the right side, with the current line highlighted in green.*
 
 ## English quick start
 
@@ -84,6 +88,12 @@ Drag the bottom edge of the converter window up or down to fit more tracks on sc
 **유튜브 검색**에서 노래를 더블클릭하면 한 곡이 대기열에 들어갑니다. 재생목록에서는 전체 또는 선택한 곡을 가져옵니다. 긴 목록은 앞 100개 항목까지 표시합니다.
 영상이나 재생목록 주소를 직접 붙여 넣을 수도 있습니다. 저장 위치와 음질은 변환 화면에서 고르세요.
 온라인 가사 검색과 업데이트 확인에도 인터넷 연결이 필요합니다.
+
+![TubeAmp 3.2.2의 재생목록 가져오기 화면. 브란덴부르크 협주곡 1번과 3번에 체크 표시가 있고 ‘선택한 2곡 가져오기’ 버튼이 보입니다.](./tubeamp-playlist-picker.png)
+
+**재생목록에서 원하는 곡만 가져오기 · 3.2.2 정식판** — 위 화면처럼 곡을 클릭해 표시한 뒤 **선택한 2곡 가져오기**를 누르세요. 목록의 일곱 곡을 모두 받으려면 옆의 **전체 가져오기**를 누르면 됩니다.
+
+*Choose tracks from a playlist in 3.2.2. Here, concertos No. 1 and No. 3 are checked. The bottom-right button imports those two tracks. The button beside it imports all seven.*
 
 ## 자주 쓰는 조작
 
