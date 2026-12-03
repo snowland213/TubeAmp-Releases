@@ -10,19 +10,23 @@
 
 ### [⬇ 최신 버전 다운로드](https://github.com/snowland213/TubeAmp-Releases/releases/latest)
 
-**Windows 10/11 64비트 · 한국어 UI · 현재 버전 3.2.1**
+**Windows 10/11 64비트 · 한국어 UI · 현재 버전 3.2.2**
 
-[설치·변경 사항](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.1) · [문제 제보 / 기능 제안](https://github.com/snowland213/TubeAmp-Releases/issues)
+[설치·변경 사항](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.2) · [문제 제보 / 기능 제안](https://github.com/snowland213/TubeAmp-Releases/issues)
 
 ## English quick start
 
 TubeAmp is a free, Winamp-inspired music player for 64-bit Windows 10 and 11. Drop a folder of music onto the playlist, double-click a track, and adjust the sound with the 10-band equalizer. You can dock the playlist and lyrics beside the player or switch to a compact album-art view. The app interface is in Korean.
 
-1. Download and run `TubeAmp-Setup-3.2.1.exe`. The installer includes everything needed for playback and MP3 conversion. [Download the Windows installer](https://github.com/snowland213/TubeAmp-Releases/releases/download/v3.2.1/TubeAmp-Setup-3.2.1.exe)
+1. Download and run `TubeAmp-Setup-3.2.2.exe`. The installer includes everything needed for playback and MP3 conversion. [Download the Windows installer](https://github.com/snowland213/TubeAmp-Releases/releases/download/v3.2.2/TubeAmp-Setup-3.2.2.exe)
 2. To find music on YouTube, click the red YouTube button and choose **유튜브 검색** (YouTube search). Double-click a song to add just that track to the conversion queue. Open a playlist to choose individual tracks or import all displayed tracks, up to the first 100 entries.
 3. New MP3 files use the song title. If a different file already has that name, TubeAmp adds a number such as `(2)`. Press **F1** for help or **F2** to check for updates.
 
-In 3.2.1, **결과 더 보기** (Show more) loads up to 12 more search results. You can also clean up missing tracks in a playlist and remove failed jobs from the conversion queue. [3.2.1 release notes in English](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.1#english)
+Drag the bottom edge of the converter window up or down to fit more tracks on screen. TubeAmp remembers the height for next time. [3.2.2 release notes in English](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.2#english)
+
+## 3.2.2 변환 창 높이 조절
+
+변환 창 하단 가장자리나 오른쪽 아래 **◢** 표시를 위아래로 끌어 대기열, 검색 결과, 가져올 곡 목록의 높이를 조절하세요. 창을 다시 열거나 앱을 재시작해도 선택한 높이가 유지됩니다.
 
 ## 3.2.1 검색 결과 더 보기와 목록 정리
 
@@ -67,7 +71,7 @@ In 3.2.1, **결과 더 보기** (Show more) loads up to 12 more search results. 
 ## 처음 설치하기
 
 1. [최신 릴리스](https://github.com/snowland213/TubeAmp-Releases/releases/latest)를 엽니다.
-2. **Assets**에서 `TubeAmp-Setup-3.2.1.exe`를 다운로드합니다.
+2. **Assets**에서 `TubeAmp-Setup-3.2.2.exe`를 다운로드합니다.
 3. 설치 파일을 실행하고 안내에 따라 설치한 뒤 TubeAmp를 켭니다.
 4. 음악 파일이나 폴더를 재생목록에 끌어다 놓고, 원하는 곡을 더블클릭합니다. `Ctrl + O`로 파일을 추가해도 됩니다.
 
