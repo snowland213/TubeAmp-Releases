@@ -8,9 +8,9 @@
 
 ### [⬇ 최신 버전 다운로드](https://github.com/snowland213/TubeAmp-Releases/releases/latest)
 
-**Windows 10/11 64비트 · 한국어 UI · 현재 버전 3.2.2**
+**Windows 10/11 64비트 · 한국어 UI · 현재 버전 3.2.3**
 
-[설치·변경 사항](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.2) · [문제 제보 / 기능 제안](https://github.com/snowland213/TubeAmp-Releases/issues)
+[설치·변경 사항](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.3) · [문제 제보 / 기능 제안](https://github.com/snowland213/TubeAmp-Releases/issues)
 
 ![클래식 스킨에서 ‘흰수염고래’를 재생하는 화면. 왼쪽에는 플레이어·EQ·재생목록이, 오른쪽에는 유튜브 검색과 동기 가사가 열려 있습니다.](./tubeamp-classic-desktop.png)
 
@@ -22,11 +22,18 @@
 
 TubeAmp is a free, Winamp-inspired music player for 64-bit Windows 10 and 11. Drop a folder of music onto the playlist, double-click a track, and adjust the sound with the 10-band equalizer. You can dock the playlist and lyrics beside the player or switch to a compact album-art view. The app interface is in Korean.
 
-1. Download and run `TubeAmp-Setup-3.2.2.exe`. The installer includes everything needed for playback and MP3 conversion. [Download the Windows installer](https://github.com/snowland213/TubeAmp-Releases/releases/download/v3.2.2/TubeAmp-Setup-3.2.2.exe)
+1. Download and run `TubeAmp-Setup-3.2.3.exe`. The installer includes everything needed for playback and MP3 conversion. [Download the Windows installer](https://github.com/snowland213/TubeAmp-Releases/releases/download/v3.2.3/TubeAmp-Setup-3.2.3.exe)
 2. To find music on YouTube, click the red YouTube button and choose **유튜브 검색** (YouTube search). Double-click a song to add just that track to the conversion queue. Open a playlist to choose individual tracks or import all displayed tracks, up to the first 100 entries.
 3. New MP3 files use the song title. If a different file already has that name, TubeAmp adds a number such as `(2)`. Press **F1** for help or **F2** to check for updates.
 
-Drag the bottom edge of the converter window up or down to fit more tracks on screen. TubeAmp remembers the height for next time. [3.2.2 release notes in English](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.2#english)
+You can paste long YouTube share links directly into search. If the playlist cannot be opened but the current video is available, choose **이 곡만 가져오기** to import just that track. [3.2.3 release notes in English](https://github.com/snowland213/TubeAmp-Releases/releases/tag/v3.2.3#english)
+
+## 3.2.3 유튜브 공유 링크와 변환 대기열 수정
+
+- 긴 유튜브 주소나 괄호로 감싼 링크도 검색창에 그대로 붙여넣을 수 있습니다.
+- 재생목록을 열 수 없을 때 이유를 안내합니다. 현재 영상이 변환 가능하면 **이 곡만 가져오기**를 선택하세요.
+- 유튜브가 숨긴 항목이 영상 ID만 있는 곡으로 다시 나타나던 문제를 고쳤습니다. **전체 가져오기**는 목록에서 확인된 삭제·비공개 영상, 진행 중이거나 예정된 라이브, 4시간을 넘는 영상을 건너뜁니다.
+- 재시도를 기다리는 작업을 대기열에서 지우면 해당 영상에 다시 접속하지 않습니다.
 
 ## 3.2.2 변환 창 높이 조절
 
@@ -75,7 +82,7 @@ Drag the bottom edge of the converter window up or down to fit more tracks on sc
 ## 처음 설치하기
 
 1. [최신 릴리스](https://github.com/snowland213/TubeAmp-Releases/releases/latest)를 엽니다.
-2. **Assets**에서 `TubeAmp-Setup-3.2.2.exe`를 다운로드합니다.
+2. **Assets**에서 `TubeAmp-Setup-3.2.3.exe`를 다운로드합니다.
 3. 설치 파일을 실행하고 안내에 따라 설치한 뒤 TubeAmp를 켭니다.
 4. 음악 파일이나 폴더를 재생목록에 끌어다 놓고, 원하는 곡을 더블클릭합니다. `Ctrl + O`로 파일을 추가해도 됩니다.
 
